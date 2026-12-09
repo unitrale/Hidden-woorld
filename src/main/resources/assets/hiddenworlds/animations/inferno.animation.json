@@ -1,0 +1,66 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"SwordEx": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.2083,
+			"bones": {
+				"sword": {
+					"position": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.2083": {
+							"vector": [0, 7, 0]
+						}
+					},
+					"scale": {
+						"0.0": {
+							"vector": [1, 1, 1]
+						},
+						"0.2083": {
+							"vector": [4, 4, 4]
+						}
+					}
+				}
+			}
+		},
+		"SwordRe": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.2083,
+			"bones": {
+				"sword": {
+					"position": {
+						"0.0": {
+							"vector": [0, 7, 0]
+						},
+						"0.2083": {
+							"vector": [0, -2, 0]
+						}
+					},
+					"scale": {
+						"0.0": {
+							"vector": [4, 4, 4]
+						},
+						"0.2083": {
+							"vector": [0, 0, 0]
+						}
+					}
+				}
+			}
+		},
+		"FlameSW": {
+			"loop": true,
+			"bones": {
+				"sword2": {
+					"position": {
+						"vector": [0, 7, 0]
+					},
+					"scale": {
+						"vector": [4, 4, 4]
+					}
+				}
+			}
+		}
+	}
+}

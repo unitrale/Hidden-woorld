@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "hiddenworlds:block/wba",
+    "up": "hiddenworlds:block/wba",
+    "north": "hiddenworlds:block/wba",
+    "east": "hiddenworlds:block/wba",
+    "south": "hiddenworlds:block/wba",
+    "west": "hiddenworlds:block/wba",
+    "particle": "hiddenworlds:block/wba"
+  },
+  "render_type": "translucent"
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:jigsaw",
+  "start_pool": "hiddenworlds:p_1",
+  "size": 7,
+  "max_distance_from_center": 128,
+  "spawn_overrides": {},
+  "step": "raw_generation",
+  "terrain_adaptation": "none",
+  "start_height": {
+    "type": "minecraft:uniform",
+    "min_inclusive": {
+      "absolute": 17
+    },
+    "max_inclusive": {
+      "absolute": 20
+    }
+  },
+  "biomes": [
+    "hiddenworlds:rs",
+    "hiddenworlds:craystal_world"
+  ],
+  "use_expansion_hack": false
+}

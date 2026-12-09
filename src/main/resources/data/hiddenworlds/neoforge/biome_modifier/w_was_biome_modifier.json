@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:craystal_world",
+  "features": "hiddenworlds:w_was",
+  "step": "underground_decoration"
+}

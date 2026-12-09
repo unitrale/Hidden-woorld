@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:rs",
+  "features": "hiddenworlds:gsp",
+  "step": "underground_decoration"
+}

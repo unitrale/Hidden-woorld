@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "hiddenworlds:craystal_world",
+    "hiddenworlds:rs"
+  ],
+  "features": "hiddenworlds:wdf",
+  "step": "raw_generation"
+}

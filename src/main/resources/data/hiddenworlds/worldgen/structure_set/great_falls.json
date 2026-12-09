@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "hiddenworlds:great_falls",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 500,
+    "separation": 350,
+    "salt": 179446419
+  }
+}

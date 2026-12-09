@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "hiddenworlds:block/mist",
+    "up": "hiddenworlds:block/mist",
+    "north": "hiddenworlds:block/mist",
+    "east": "hiddenworlds:block/mist",
+    "south": "hiddenworlds:block/mist",
+    "west": "hiddenworlds:block/mist",
+    "particle": "hiddenworlds:block/mist"
+  },
+  "render_type": "translucent"
+}

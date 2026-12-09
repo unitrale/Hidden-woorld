@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "hiddenworlds:p_1",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 7,
+    "separation": 4,
+    "salt": 637279414
+  }
+}

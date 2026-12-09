@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Not specified"
+
+[[mods]]
+modId="hiddenworlds"
+version="1.0.0"
+displayName="Hidden-Worlds"
+credits="Originally created with MCreator"
+authors="joe"
+description="Hidden World dimension, Inferno sword and spawn markers. Ported from 1.20.1 Forge."
+
+[[dependencies.hiddenworlds]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.hiddenworlds]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"

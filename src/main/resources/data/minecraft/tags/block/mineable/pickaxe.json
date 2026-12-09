@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "hiddenworlds:bla",
+    "hiddenworlds:wa",
+    "hiddenworlds:ba",
+    "hiddenworlds:ga",
+    "hiddenworlds:ya",
+    "hiddenworlds:oa",
+    "hiddenworlds:ra",
+    "hiddenworlds:white_purple_spots",
+    "hiddenworlds:white_blue_spots",
+    "hiddenworlds:white_green_spots",
+    "hiddenworlds:white_yellow_spots",
+    "hiddenworlds:white_orange_spots",
+    "hiddenworlds:white_red_spots",
+    "hiddenworlds:white_spots",
+    "hiddenworlds:purple_spots",
+    "hiddenworlds:blue_spots",
+    "hiddenworlds:yellow_spots",
+    "hiddenworlds:orange_spots",
+    "hiddenworlds:red_spots",
+    "hiddenworlds:green_spots"
+  ]
+}
