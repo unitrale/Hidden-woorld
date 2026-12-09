@@ -4,7 +4,8 @@
     "hiddenworlds:craystal_world",
     "hiddenworlds:rainbow_hollows",
     "hiddenworlds:rs",
-    "hiddenworlds:violet_dunes"
+    "hiddenworlds:violet_dunes",
+    "hiddenworlds:whispering_grotto"
   ],
   "features": "hiddenworlds:hzf",
   "step": "raw_generation"

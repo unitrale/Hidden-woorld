@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:whispering_grotto",
+  "features": "hiddenworlds:v3_whispering_grotto_ore0",
+  "step": "underground_ores"
+}

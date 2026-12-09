@@ -1,0 +1,56 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.5,
+  "downfall": 0.1,
+  "effects": {
+    "particle": {
+      "options": {
+        "type": "minecraft:glow"
+      },
+      "probability": 0.01
+    },
+    "foliage_color": -15770,
+    "grass_color": -15770,
+    "sky_color": -7504,
+    "fog_color": -19605,
+    "water_color": -10889528,
+    "water_fog_color": -15050138,
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    },
+    "additions_sound": {
+      "sound": "minecraft:block.amethyst_block.chime",
+      "tick_chance": 0.004
+    }
+  },
+  "spawners": {
+    "monster": [],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": [
+    "hiddenworlds:ember"
+  ],
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ]
+}

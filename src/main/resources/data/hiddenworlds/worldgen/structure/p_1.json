@@ -16,10 +16,12 @@
     }
   },
   "biomes": [
-    "hiddenworlds:rs",
     "hiddenworlds:craystal_world",
-    "hiddenworlds:rainbow_hollows",
+    "hiddenworlds:dragon_roost",
+    "hiddenworlds:ember_vault",
     "hiddenworlds:glowing_wastes",
+    "hiddenworlds:rainbow_hollows",
+    "hiddenworlds:rs",
     "hiddenworlds:verdant_shards"
   ],
   "use_expansion_hack": false

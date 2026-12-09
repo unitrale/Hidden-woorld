@@ -16,6 +16,7 @@
     }
   },
   "biomes": [
+    "hiddenworlds:luminous_lagoon",
     "hiddenworlds:sapphire_depths"
   ],
   "use_expansion_hack": false

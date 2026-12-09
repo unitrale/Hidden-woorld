@@ -3,6 +3,7 @@
   "biomes": [
     "hiddenworlds:craystal_world",
     "hiddenworlds:rs",
+    "hiddenworlds:skyfall_chasm",
     "hiddenworlds:verdant_shards"
   ],
   "features": "hiddenworlds:grf",

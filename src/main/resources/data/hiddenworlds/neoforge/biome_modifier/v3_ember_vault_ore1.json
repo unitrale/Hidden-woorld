@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:ember_vault",
+  "features": "hiddenworlds:v3_ember_vault_ore1",
+  "step": "underground_ores"
+}

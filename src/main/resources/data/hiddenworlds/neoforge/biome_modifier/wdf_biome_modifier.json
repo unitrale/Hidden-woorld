@@ -2,9 +2,11 @@
   "type": "neoforge:add_features",
   "biomes": [
     "hiddenworlds:craystal_world",
+    "hiddenworlds:luminous_lagoon",
     "hiddenworlds:rainbow_hollows",
     "hiddenworlds:rs",
-    "hiddenworlds:sapphire_depths"
+    "hiddenworlds:sapphire_depths",
+    "hiddenworlds:whispering_grotto"
   ],
   "features": "hiddenworlds:wdf",
   "step": "raw_generation"

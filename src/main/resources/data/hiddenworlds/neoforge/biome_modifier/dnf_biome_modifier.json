@@ -3,12 +3,18 @@
   "biomes": [
     "hiddenworlds:craystal_world",
     "hiddenworlds:crimson_ridge",
+    "hiddenworlds:crystal_cathedral",
+    "hiddenworlds:dragon_roost",
+    "hiddenworlds:ember_vault",
     "hiddenworlds:glowing_wastes",
+    "hiddenworlds:luminous_lagoon",
     "hiddenworlds:rainbow_hollows",
     "hiddenworlds:rs",
     "hiddenworlds:sapphire_depths",
+    "hiddenworlds:skyfall_chasm",
     "hiddenworlds:verdant_shards",
-    "hiddenworlds:violet_dunes"
+    "hiddenworlds:violet_dunes",
+    "hiddenworlds:whispering_grotto"
   ],
   "features": "hiddenworlds:dnf",
   "step": "underground_decoration"

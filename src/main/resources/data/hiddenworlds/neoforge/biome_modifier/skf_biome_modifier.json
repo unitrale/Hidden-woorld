@@ -3,9 +3,11 @@
   "biomes": [
     "hiddenworlds:craystal_world",
     "hiddenworlds:dead_world",
+    "hiddenworlds:ember_vault",
     "hiddenworlds:glowing_wastes",
     "hiddenworlds:rs",
-    "hiddenworlds:sapphire_depths"
+    "hiddenworlds:sapphire_depths",
+    "hiddenworlds:skyfall_chasm"
   ],
   "features": "hiddenworlds:skf",
   "step": "raw_generation"

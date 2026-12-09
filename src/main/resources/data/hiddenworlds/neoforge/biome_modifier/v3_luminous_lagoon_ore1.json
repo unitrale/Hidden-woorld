@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:luminous_lagoon",
+  "features": "hiddenworlds:v3_luminous_lagoon_ore1",
+  "step": "underground_ores"
+}

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:crystal_cathedral",
+  "features": "hiddenworlds:v3_crystal_cathedral_ore2",
+  "step": "underground_ores"
+}

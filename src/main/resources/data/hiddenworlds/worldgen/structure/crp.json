@@ -17,7 +17,8 @@
   },
   "biomes": [
     "hiddenworlds:craystal_world",
-    "hiddenworlds:crimson_ridge"
+    "hiddenworlds:crimson_ridge",
+    "hiddenworlds:crystal_cathedral"
   ],
   "use_expansion_hack": false
 }

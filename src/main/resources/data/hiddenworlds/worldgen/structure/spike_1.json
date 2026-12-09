@@ -16,9 +16,11 @@
     }
   },
   "biomes": [
+    "hiddenworlds:crystal_cathedral",
     "hiddenworlds:rs",
-    "hiddenworlds:violet_dunes",
-    "hiddenworlds:sapphire_depths"
+    "hiddenworlds:sapphire_depths",
+    "hiddenworlds:skyfall_chasm",
+    "hiddenworlds:violet_dunes"
   ],
   "use_expansion_hack": false
 }

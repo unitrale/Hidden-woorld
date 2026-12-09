@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:skyfall_chasm",
+  "features": "hiddenworlds:v3_skyfall_chasm_ore0",
+  "step": "underground_ores"
+}
