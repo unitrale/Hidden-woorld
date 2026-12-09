@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:crimson_ridge",
+  "features": "hiddenworlds:v2_crimson_ridge_nubs",
+  "step": "vegetal_decoration"
+}

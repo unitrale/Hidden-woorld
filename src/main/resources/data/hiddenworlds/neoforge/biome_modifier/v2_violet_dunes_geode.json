@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:violet_dunes",
+  "features": "hiddenworlds:v2_violet_dunes_geode",
+  "step": "local_modifications"
+}

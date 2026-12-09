@@ -37,5 +37,11 @@
   "block.hiddenworlds.white_yellow_spots": "Blue-Spots",
   "biome.hiddenworlds.dead_world": "Dead World",
   "block.hiddenworlds.wra": "WRA",
-  "item_group.hiddenworlds.hidden_worlds": "Hidden Worlds"
+  "item_group.hiddenworlds.hidden_worlds": "Hidden Worlds",
+  "biome.hiddenworlds.rainbow_hollows": "Rainbow Hollows",
+  "biome.hiddenworlds.glowing_wastes": "Glowing Wastes",
+  "biome.hiddenworlds.crimson_ridge": "Crimson Ridge",
+  "biome.hiddenworlds.verdant_shards": "Verdant Shards",
+  "biome.hiddenworlds.sapphire_depths": "Sapphire Depths",
+  "biome.hiddenworlds.violet_dunes": "Violet Dunes"
 }

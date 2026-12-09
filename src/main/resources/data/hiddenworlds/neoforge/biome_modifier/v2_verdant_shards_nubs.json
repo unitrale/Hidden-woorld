@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:verdant_shards",
+  "features": "hiddenworlds:v2_verdant_shards_nubs",
+  "step": "vegetal_decoration"
+}

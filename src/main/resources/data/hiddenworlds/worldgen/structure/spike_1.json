@@ -15,6 +15,10 @@
       "absolute": 128
     }
   },
-  "biomes": "hiddenworlds:rs",
+  "biomes": [
+    "hiddenworlds:rs",
+    "hiddenworlds:violet_dunes",
+    "hiddenworlds:sapphire_depths"
+  ],
   "use_expansion_hack": false
 }

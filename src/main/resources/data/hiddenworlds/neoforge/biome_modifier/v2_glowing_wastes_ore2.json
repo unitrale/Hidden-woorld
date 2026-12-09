@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:glowing_wastes",
+  "features": "hiddenworlds:v2_glowing_wastes_ore2",
+  "step": "underground_ores"
+}

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:craystal_world",
+  "features": "hiddenworlds:v2_craystal_world_geode",
+  "step": "local_modifications"
+}

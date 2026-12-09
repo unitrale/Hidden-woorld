@@ -2,7 +2,10 @@
   "type": "neoforge:add_features",
   "biomes": [
     "hiddenworlds:craystal_world",
-    "hiddenworlds:rs"
+    "hiddenworlds:dead_world",
+    "hiddenworlds:glowing_wastes",
+    "hiddenworlds:rs",
+    "hiddenworlds:sapphire_depths"
   ],
   "features": "hiddenworlds:skf",
   "step": "raw_generation"

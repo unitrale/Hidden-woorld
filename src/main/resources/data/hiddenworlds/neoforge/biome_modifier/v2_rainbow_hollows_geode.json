@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:rainbow_hollows",
+  "features": "hiddenworlds:v2_rainbow_hollows_geode",
+  "step": "local_modifications"
+}

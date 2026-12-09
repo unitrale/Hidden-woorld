@@ -5,16 +5,27 @@
   "effects": {
     "particle": {
       "options": {
-        "type": "smoke"
+        "type": "minecraft:white_ash"
       },
-      "probability": 0.005
+      "probability": 0.02
     },
     "foliage_color": -6710887,
     "grass_color": -6710887,
     "sky_color": -6710887,
     "fog_color": -6710887,
     "water_color": -12487281,
-    "water_fog_color": -12687757
+    "water_fog_color": -12687757,
+    "ambient_sound": "minecraft:ambient.basalt_deltas.loop",
+    "mood_sound": {
+      "sound": "minecraft:ambient.nether_wastes.mood",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    },
+    "additions_sound": {
+      "sound": "minecraft:ambient.soul_sand_valley.additions",
+      "tick_chance": 0.0111
+    }
   },
   "spawners": {
     "monster": [],

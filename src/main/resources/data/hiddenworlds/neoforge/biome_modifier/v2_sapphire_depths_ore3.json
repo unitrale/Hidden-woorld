@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:sapphire_depths",
+  "features": "hiddenworlds:v2_sapphire_depths_ore3",
+  "step": "underground_ores"
+}

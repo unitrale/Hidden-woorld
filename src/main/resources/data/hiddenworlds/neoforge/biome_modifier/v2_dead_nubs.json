@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:dead_world",
+  "features": "hiddenworlds:v2_dead_nubs",
+  "step": "vegetal_decoration"
+}

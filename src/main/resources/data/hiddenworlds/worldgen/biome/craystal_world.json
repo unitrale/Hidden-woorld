@@ -5,16 +5,27 @@
   "effects": {
     "particle": {
       "options": {
-        "type": "end_rod"
+        "type": "minecraft:glow"
       },
-      "probability": 0.0005
+      "probability": 0.004
     },
     "foliage_color": -224769,
     "grass_color": -224769,
     "sky_color": -224769,
     "fog_color": -224769,
     "water_color": -16725505,
-    "water_fog_color": -16685182
+    "water_fog_color": -16685182,
+    "ambient_sound": "minecraft:ambient.warped_forest.loop",
+    "mood_sound": {
+      "sound": "minecraft:ambient.warped_forest.mood",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    },
+    "additions_sound": {
+      "sound": "minecraft:ambient.warped_forest.additions",
+      "tick_chance": 0.0111
+    }
   },
   "spawners": {
     "monster": [],

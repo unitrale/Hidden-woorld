@@ -2,7 +2,9 @@
   "type": "neoforge:add_features",
   "biomes": [
     "hiddenworlds:craystal_world",
-    "hiddenworlds:rs"
+    "hiddenworlds:rainbow_hollows",
+    "hiddenworlds:rs",
+    "hiddenworlds:violet_dunes"
   ],
   "features": "hiddenworlds:hzf",
   "step": "raw_generation"
