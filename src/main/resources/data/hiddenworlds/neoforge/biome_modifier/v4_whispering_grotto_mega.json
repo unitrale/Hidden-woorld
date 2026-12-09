@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:whispering_grotto",
+  "features": "hiddenworlds:v4_whispering_grotto_mega",
+  "step": "vegetal_decoration"
+}

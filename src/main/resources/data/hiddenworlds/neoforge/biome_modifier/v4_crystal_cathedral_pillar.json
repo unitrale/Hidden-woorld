@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:crystal_cathedral",
+  "features": "hiddenworlds:v4_crystal_cathedral_pillar",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,39 @@
+{
+  "type": "hiddenworlds:crystal",
+  "config": {
+    "shape": "pillar",
+    "body": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "weight": 3,
+          "data": {
+            "Name": "hiddenworlds:white_blue_spots"
+          }
+        },
+        {
+          "weight": 1,
+          "data": {
+            "Name": "hiddenworlds:white_spots"
+          }
+        }
+      ]
+    },
+    "accent": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "hiddenworlds:wwa"
+      }
+    },
+    "height": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 1,
+      "max_inclusive": 1
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 2,
+      "max_inclusive": 4
+    }
+  }
+}

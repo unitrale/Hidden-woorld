@@ -1,6 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "biomes": "hiddenworlds:dragon_roost",
-  "features": "hiddenworlds:v3_dragon_roost_spires",
-  "step": "vegetal_decoration"
-}

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:craystal_world",
+  "features": "hiddenworlds:v4_craystal_world_mega",
+  "step": "vegetal_decoration"
+}

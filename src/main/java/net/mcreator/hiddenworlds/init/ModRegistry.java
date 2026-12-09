@@ -16,6 +16,9 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
+import net.mcreator.hiddenworlds.worldgen.CrystalConfig;
+import net.mcreator.hiddenworlds.worldgen.CrystalFeature;
+import net.minecraft.world.level.levelgen.feature.Feature;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -26,6 +29,9 @@ public final class ModRegistry {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(HiddenWorlds.MODID);
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(HiddenWorlds.MODID);
     public static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, HiddenWorlds.MODID);
+
+    public static final DeferredRegister<Feature<?>> FEATURES = DeferredRegister.create(Registries.FEATURE, HiddenWorlds.MODID);
+    public static final DeferredHolder<Feature<?>, CrystalFeature> CRYSTAL = FEATURES.register("crystal", CrystalFeature::new);
 
     private static final List<DeferredBlock<?>> TAB_BLOCKS = new java.util.ArrayList<>();
 
@@ -94,6 +100,7 @@ public final class ModRegistry {
         BLOCKS.register(bus);
         ITEMS.register(bus);
         TABS.register(bus);
+        FEATURES.register(bus);
     }
 
     private static void marker(String name, String entityId, float hardness) {

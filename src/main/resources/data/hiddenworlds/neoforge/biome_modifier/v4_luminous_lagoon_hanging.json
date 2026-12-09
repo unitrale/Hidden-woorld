@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "hiddenworlds:luminous_lagoon",
+  "features": "hiddenworlds:v4_luminous_lagoon_hanging",
+  "step": "vegetal_decoration"
+}
