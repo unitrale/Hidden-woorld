@@ -7,24 +7,23 @@
       "options": {
         "type": "minecraft:end_rod"
       },
-      "probability": 0.004
+      "probability": 0.006
     },
-    "foliage_color": -5216513,
-    "grass_color": -5216513,
-    "sky_color": -3563265,
-    "fog_color": -10802530,
-    "water_color": -5747201,
-    "water_fog_color": -13889700,
-    "ambient_sound": "minecraft:ambient.basalt_deltas.loop",
+    "foliage_color": -4158209,
+    "grass_color": -4158209,
+    "sky_color": -2968065,
+    "fog_color": -6589720,
+    "water_color": -6657025,
+    "water_fog_color": -13297554,
     "mood_sound": {
-      "sound": "minecraft:ambient.basalt_deltas.mood",
+      "sound": "minecraft:ambient.cave",
       "tick_delay": 6000,
       "block_search_extent": 8,
       "offset": 2.0
     },
     "additions_sound": {
-      "sound": "minecraft:ambient.basalt_deltas.additions",
-      "tick_chance": 0.0111
+      "sound": "minecraft:block.amethyst_block.chime",
+      "tick_chance": 0.004
     }
   },
   "spawners": {

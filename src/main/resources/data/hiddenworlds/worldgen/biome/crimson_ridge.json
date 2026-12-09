@@ -5,26 +5,25 @@
   "effects": {
     "particle": {
       "options": {
-        "type": "minecraft:crimson_spore"
+        "type": "minecraft:spore_blossom_air"
       },
-      "probability": 0.05
+      "probability": 0.03
     },
-    "foliage_color": -42442,
-    "grass_color": -42442,
-    "sky_color": -30106,
-    "fog_color": -6279138,
-    "water_color": -45778,
-    "water_fog_color": -10744049,
-    "ambient_sound": "minecraft:ambient.crimson_forest.loop",
+    "foliage_color": -28737,
+    "grass_color": -28737,
+    "sky_color": -15655,
+    "fog_color": -1533241,
+    "water_color": -11546171,
+    "water_fog_color": -15445910,
     "mood_sound": {
-      "sound": "minecraft:ambient.crimson_forest.mood",
+      "sound": "minecraft:ambient.cave",
       "tick_delay": 6000,
       "block_search_extent": 8,
       "offset": 2.0
     },
     "additions_sound": {
-      "sound": "minecraft:ambient.crimson_forest.additions",
-      "tick_chance": 0.0111
+      "sound": "minecraft:block.amethyst_block.chime",
+      "tick_chance": 0.004
     }
   },
   "spawners": {

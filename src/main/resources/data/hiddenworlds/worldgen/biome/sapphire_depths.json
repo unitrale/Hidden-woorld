@@ -5,26 +5,25 @@
   "effects": {
     "particle": {
       "options": {
-        "type": "minecraft:soul_fire_flame"
+        "type": "minecraft:glow"
       },
-      "probability": 0.004
+      "probability": 0.006
     },
-    "foliage_color": -11568129,
-    "grass_color": -11568129,
-    "sky_color": -8410881,
-    "fog_color": -14729314,
-    "water_color": -13800449,
-    "water_fog_color": -16114074,
-    "ambient_sound": "minecraft:ambient.soul_sand_valley.loop",
+    "foliage_color": -9461505,
+    "grass_color": -9461505,
+    "sky_color": -7358209,
+    "fog_color": -11567136,
+    "water_color": -13792001,
+    "water_fog_color": -16044166,
     "mood_sound": {
-      "sound": "minecraft:ambient.soul_sand_valley.mood",
+      "sound": "minecraft:ambient.cave",
       "tick_delay": 6000,
       "block_search_extent": 8,
       "offset": 2.0
     },
     "additions_sound": {
-      "sound": "minecraft:ambient.soul_sand_valley.additions",
-      "tick_chance": 0.0111
+      "sound": "minecraft:block.amethyst_block.chime",
+      "tick_chance": 0.004
     }
   },
   "spawners": {

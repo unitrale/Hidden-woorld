@@ -9,22 +9,21 @@
       },
       "probability": 0.006
     },
-    "foliage_color": -39220,
-    "grass_color": -39220,
-    "sky_color": -19482,
-    "fog_color": -2051841,
-    "water_color": -8758017,
-    "water_fog_color": -12899700,
-    "ambient_sound": "minecraft:ambient.warped_forest.loop",
+    "foliage_color": -8589112,
+    "grass_color": -8589112,
+    "sky_color": -4675073,
+    "fog_color": -6301441,
+    "water_color": -13248816,
+    "water_fog_color": -15839893,
     "mood_sound": {
-      "sound": "minecraft:ambient.warped_forest.mood",
+      "sound": "minecraft:ambient.cave",
       "tick_delay": 6000,
       "block_search_extent": 8,
       "offset": 2.0
     },
     "additions_sound": {
-      "sound": "minecraft:ambient.warped_forest.additions",
-      "tick_chance": 0.0111
+      "sound": "minecraft:block.amethyst_block.chime",
+      "tick_chance": 0.004
     }
   },
   "spawners": {
